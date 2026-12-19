@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assignment Roadmap"
+  short_description: "Turn a brief and rubric into a self-study plan"
+  default_prompt: "$assignment-roadmap Build a plan from my brief, with self-checks and a submission checklist."

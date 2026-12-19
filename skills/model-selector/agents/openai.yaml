@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Selector"
+  short_description: "Choose one model or reasoning tier for a task"
+  default_prompt: "$model-selector Recommend one option for the task I describe."

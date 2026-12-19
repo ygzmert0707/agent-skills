@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestrator Agent"
+  short_description: "Delegate work, verify changes and integrate results"
+  default_prompt: "$orchestrator-agent Coordinate subagents for the task I describe and independently check their work."
