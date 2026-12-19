@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Check"
+  short_description: "Decide when to move a conversation to a fresh chat"
+  default_prompt: "$context-check Check context and prepare a handoff if needed."

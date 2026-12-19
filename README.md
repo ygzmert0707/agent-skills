@@ -1,12 +1,16 @@
 # Codex Skills
 
-Three portable skills for **Codex**, **Claude Code** and **Google Antigravity**. Each one works on its own. The collection contains Markdown instructions and optional Codex UI metadata. It ships no executable scripts.
+Five portable skills for **Codex**, **Claude Code** and **Google Antigravity**. Each one works on its own. The collection contains Markdown instructions and optional Codex UI metadata. It ships no executable scripts.
 
 | Skill | Ask it to… | What you get |
 |---|---|---|
 | [Assignment Roadmap](skills/assignment-roadmap/) | Organise a brief and rubric | A step-by-step guide with self-checks and a submission checklist |
 | [Model Selector](skills/model-selector/) | Choose a model for a proposed task | One label, without starting the task |
 | [Orchestrator Agent](skills/orchestrator-agent/) | Coordinate a team on a larger task | Scoped assignments, independent review and a combined result |
+| [Context Check](skills/context-check/) | Decide whether to start a fresh chat | A context check and a handoff prompt when needed |
+| [Usage Check](skills/usage-check/) | Decide whether to pause before a quota reset | A budget check and a recovery checkpoint when needed |
+
+**Which check should I use?** Context Check considers how much of the conversation window is **used**. Usage Check considers how much account allowance **remains**. Both run on demand, ask for missing readings and can produce a chat-only handoff if you request no file writes.
 
 ## Install
 
@@ -16,6 +20,12 @@ Run one command from the project root with Git and Node.js available. The [Skill
 
 ```sh
 npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill '*' --copy -y
+```
+
+**Only the two checkpoint skills**
+
+```sh
+npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill context-check --skill usage-check --copy -y
 ```
 
 **One host**

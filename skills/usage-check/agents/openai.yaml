@@ -1,0 +1,4 @@
+interface:
+  display_name: "Usage Check"
+  short_description: "Decide when to pause based on remaining usage"
+  default_prompt: "$usage-check Check my remaining allowance and prepare a checkpoint if needed."
