@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # Agent Skills
 
 [Turkish edition](https://github.com/ygzmert0707/agent-skills-tr) · Choose one language per project to avoid overwriting same-name skills.
