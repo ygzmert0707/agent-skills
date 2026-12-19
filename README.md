@@ -68,3 +68,8 @@ You can also ask for a skill by name. If a skill is missing, check that the path
 ## Project notes
 
 Designed by Yagiz Mert with AI assistance from Codex for drafting, translation and verification. The orchestration workflow draws on [Paul Berg's orchestration skill](https://github.com/paulrberg/agent-skills/tree/main/skills/orchestration) and [am-will's Parallel](https://github.com/am-will/codex-skills/tree/main/skills/parallel). Neither is a runtime dependency.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
