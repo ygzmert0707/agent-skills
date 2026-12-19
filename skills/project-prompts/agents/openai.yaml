@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Prompts"
+  short_description: "Write kickoff and resume prompts for an agent"
+  default_prompt: "$project-prompts Create the kickoff and resume files for this project and briefly explain how to use them."

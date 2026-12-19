@@ -11,7 +11,7 @@ The guide opens with the first concrete action and ends with a checklist. Confli
 ## Install this skill
 
 ```sh
-npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill assignment-roadmap --copy -y
+npx skills add ygzmert0707/agent-skills -a codex claude-code antigravity --skill assignment-roadmap --copy -y
 ```
 
 See the [installation guide](../../README.md) for single-host installation and invocation syntax.

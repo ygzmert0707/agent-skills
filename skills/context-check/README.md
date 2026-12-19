@@ -13,7 +13,7 @@ If the indicator is unavailable, the skill asks you for the displayed value. Thr
 ## Install this skill
 
 ```sh
-npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill context-check --copy -y
+npx skills add ygzmert0707/agent-skills -a codex claude-code antigravity --skill context-check --copy -y
 ```
 
 In Codex use `$context-check`. In Claude Code or Antigravity use `/context-check`. You can also request the skill by name.

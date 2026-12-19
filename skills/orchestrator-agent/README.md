@@ -17,7 +17,7 @@ See the [workflow](SKILL.md) and [domain checks](references/checks.md) for revie
 ## Install this skill
 
 ```sh
-npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill orchestrator-agent --copy -y
+npx skills add ygzmert0707/agent-skills -a codex claude-code antigravity --skill orchestrator-agent --copy -y
 ```
 
 See the [installation guide](../../README.md) for single-host installation and invocation syntax.

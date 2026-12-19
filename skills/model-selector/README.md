@@ -15,7 +15,7 @@ On Claude Code and Antigravity, include the exact options you can select for the
 ## Install this skill
 
 ```sh
-npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill model-selector --copy -y
+npx skills add ygzmert0707/agent-skills -a codex claude-code antigravity --skill model-selector --copy -y
 ```
 
 See the [installation guide](../../README.md) for single-host installation and invocation syntax.

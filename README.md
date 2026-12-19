@@ -1,6 +1,8 @@
-# Codex Skills
+# Agent Skills
 
-Five portable skills for **Codex**, **Claude Code** and **Google Antigravity**. Each one works on its own. The collection contains Markdown instructions and optional Codex UI metadata. It ships no executable scripts.
+[Turkish edition](https://github.com/ygzmert0707/agent-skills-tr) · Choose one language per project to avoid overwriting same-name skills.
+
+Six portable skills for **Codex**, **Claude Code** and **Google Antigravity**. Each one works on its own. The collection contains Markdown instructions and optional Codex UI metadata. It ships no executable scripts.
 
 | Skill | Ask it to… | What you get |
 |---|---|---|
@@ -9,6 +11,8 @@ Five portable skills for **Codex**, **Claude Code** and **Google Antigravity**. 
 | [Orchestrator Agent](skills/orchestrator-agent/) | Coordinate a team on a larger task | Scoped assignments, independent review and a combined result |
 | [Context Check](skills/context-check/) | Decide whether to start a fresh chat | A context check and a handoff prompt when needed |
 | [Usage Check](skills/usage-check/) | Decide whether to pause before a quota reset | A budget check and a recovery checkpoint when needed |
+| [Project Prompts](skills/project-prompts/) | Turn a conversation into reusable instructions | Kickoff and resume Markdown files |
+| [Project Prompts](skills/project-prompts/) | Turn a conversation into reusable instructions | Kickoff and resume Markdown files |
 
 **Which check should I use?** Context Check considers how much of the conversation window is **used**. Usage Check considers how much account allowance **remains**. Both run on demand, ask for missing readings and can produce a chat-only handoff if you request no file writes.
 
@@ -19,26 +23,26 @@ Run one command from the project root with Git and Node.js available. The [Skill
 **All three hosts**
 
 ```sh
-npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill '*' --copy -y
+npx skills add ygzmert0707/agent-skills -a codex claude-code antigravity --skill '*' --copy -y
 ```
 
 **Only the two checkpoint skills**
 
 ```sh
-npx skills add ygzmert0707/codex-skills -a codex claude-code antigravity --skill context-check --skill usage-check --copy -y
+npx skills add ygzmert0707/agent-skills -a codex claude-code antigravity --skill context-check --skill usage-check --copy -y
 ```
 
 **One host**
 
 ```sh
 # Codex
-npx skills add ygzmert0707/codex-skills -a codex --skill '*' --copy -y
+npx skills add ygzmert0707/agent-skills -a codex --skill '*' --copy -y
 
 # Claude Code
-npx skills add ygzmert0707/codex-skills -a claude-code --skill '*' --copy -y
+npx skills add ygzmert0707/agent-skills -a claude-code --skill '*' --copy -y
 
 # Google Antigravity
-npx skills add ygzmert0707/codex-skills -a antigravity --skill '*' --copy -y
+npx skills add ygzmert0707/agent-skills -a antigravity --skill '*' --copy -y
 ```
 
 The examples use PowerShell or a POSIX shell. In Windows Command Prompt use double quotes around the asterisk. Add `-g` for a user-wide installation. Replace `'*'` with a skill name to install just one. Run the same command again to refresh a copy after checking for local edits.
